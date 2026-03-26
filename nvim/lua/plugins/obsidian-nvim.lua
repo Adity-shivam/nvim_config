@@ -21,14 +21,11 @@ return {
     workspaces = {
       {
         name = "My Vault",
-        path = "~/Documents/Obsidian Vault",
-      },
-      {
-        name = "work",
-        path = "~/vaults/work",
+        path = "~/Documents/Obsidian_Vault",
       },
     },
 
     -- see below for full list of options 👇
   },
 }
+--return {}
